@@ -6,7 +6,9 @@ body {
 #one {
   display: flex;
   gap: 0.5em;
-  margin: 0;}
+  margin: 0;
+}
+
 #one-left {
   background-color: lightcoral;
   height: 50vh;
@@ -26,6 +28,11 @@ body {
     width: 50%;
 }
 
+#two-right {
+    background-color: lightcoral;
+    height: 40vh;
+    width: 50%;
+}
 
 
 .grid > * {
